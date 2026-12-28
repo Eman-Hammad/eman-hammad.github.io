@@ -1,0 +1,11 @@
+---
+title: "About"
+permalink: /about/
+description: "Biography of Eman Hammad, Assistant Professor at Texas A&M University."
+---
+<div class="bio">{% include photo.html %}<div class="read">{% for p in site.data.profile.full_bio %}<p>{{ p | escape }}</p>{% endfor %}</div></div>
+{% include profile_links.html %}
+<h2>Awards</h2>
+<ul class="facts">{% for a in site.data.awards %}<li><span>{{ a.year }}</span><span><strong>{{ a.title }}</strong><br>{{ a.from | escape }}</span></li>{% endfor %}</ul>
+<h2>Professional service</h2>
+<ul class="facts">{% for a in site.data.service %}<li><span>{{ a.years }}</span><span><strong>{{ a.role }}</strong><br>{{ a.place | escape }}</span></li>{% endfor %}</ul>

@@ -1,0 +1,1 @@
+{% assign me = site.data.profile %}{% if me.photo != "" %}<img class="photo" src="{{ me.photo | relative_url }}" alt="{{ me.photo_alt }}" width="800" height="800">{% else %}<div class="photo"><svg viewBox="0 0 100 92" aria-hidden="true" fill="#7f9bc4"><circle cx="50" cy="36" r="21"/><path d="M6 92c2-24 20-31 44-31s42 7 44 31z"/></svg></div>{% endif %}

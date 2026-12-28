@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<div class="{% if page.brand == 'istar' %}gold{% else %}intro{% endif %}"><div class="w">
+  <div class="pagehead">
+    {% if page.brand == 'istar' %}<img class="logo small" src="{{ site.data.istar.lab.logo | relative_url }}" alt="{{ site.data.istar.lab.name }}" width="1211" height="287">{% endif %}
+    <h1>{{ page.title }}</h1>
+    {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+  </div>
+</div></div>
+<div class="w sec prose">
+{{ content }}
+</div>

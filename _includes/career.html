@@ -1,0 +1,8 @@
+{% assign n = site.data.career | size %}{% assign tones = "navy,royal,sky,sage,mist,navy" | split: "," %}
+<div class="career" tabindex="0" role="region" aria-label="Career path" style="--n:{{ n }}"><div class="track">
+  <ol class="path">{% for s in site.data.career %}{% assign top = forloop.index0 %}<li>
+    <svg viewBox="0 0 170 150" aria-hidden="true">{% for i in (0..top) %}{% assign lift = i | times: -14 %}<g transform="translate(0 {{ lift }})"><g class="float {% if forloop.last and s == site.data.career.last %}t-gold{% else %}t-{{ tones[i] }}{% endif %}" style="--up:{{ i | times: 0.5 }}"><path class="side" d="M5 111L85 139L165 111V118L85 146L5 118z"/><path class="face" d="M85 83L165 111L85 139L5 111z"/><path class="grid" d="M105 90L25 118M125 97L45 125M145 104L65 132M65 90L145 118M45 97L125 125M25 104L105 132"/></g></g>{% endfor %}</svg>
+    <div><b>{{ s.years }}</b><strong>{{ s.title }}</strong><p>{{ s.place | escape }}</p>{% if s.also_title %}<strong>{{ s.also_title }}</strong><p>{{ s.also_place | escape }}</p>{% endif %}</div></li>
+  {% endfor %}</ol>
+  <svg class="rail" viewBox="0 0 1200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10H1200" fill="none" stroke="#2f55a4" stroke-width="3"/><path class="run" d="M0 10H1200" fill="none" stroke="#e0a526" stroke-width="6" stroke-linecap="round" pathLength="1000" stroke-dasharray="90 910"/></svg>
+</div></div>

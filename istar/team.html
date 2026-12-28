@@ -1,0 +1,8 @@
+---
+title: "Team"
+permalink: /istar/team/
+description: "The people of the iSTAR Lab."
+---
+{% for g in site.data.istar.groups %}{% assign list = site.data.istar.people | where: "group", g %}{% if list.size > 0 %}<h2>{{ g }}</h2>
+<ul class="people">{% for p in list %}<li>{% if p.photo != "" %}<img src="{{ p.photo | relative_url }}" alt="" width="120" height="120" loading="lazy">{% else %}{% assign w = p.name | split: " " %}<span class="initials" aria-hidden="true">{{ w.first | slice: 0 }}{{ w.last | slice: 0 }}</span>{% endif %}<div><h3>{% if p.link != "" %}<a href="{{ p.link | relative_url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3><p>{{ p.topic | escape }}</p>{% if p.now %}<p>Now at {{ p.now | escape }}</p>{% endif %}</div></li>{% endfor %}</ul>
+{% endif %}{% endfor %}

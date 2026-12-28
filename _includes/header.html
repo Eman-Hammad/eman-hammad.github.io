@@ -1,0 +1,9 @@
+<header class="top">
+  <a href="{{ '/' | relative_url }}">{{ site.data.profile.name }}</a>
+  <button class="open" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Main"><ul>
+    {% for item in site.data.navigation %}{% if item.children %}<li class="sub"><button type="button" aria-expanded="false">{{ item.label }}</button><ul>{% for c in item.children %}<li><a href="{{ c.url | relative_url }}"{% if page.url == c.url %} aria-current="page"{% endif %}>{{ c.label }}</a></li>{% endfor %}</ul></li>
+    {% else %}<li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+    {% endif %}{% endfor %}
+  </ul></nav>
+</header>

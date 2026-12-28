@@ -1,0 +1,160 @@
+# TEAM. To add someone: copy the five example lines, paste them below, and remove the # signs.
+#   group   Director, Postdoctoral researchers, Ph.D. students, M.S. students,
+#           Undergraduate researchers, Visitors, External collaborators or Alumni
+#   now     optional, for alumni: where they work, such as now: NASA
+#   photo   upload to istar/assets, then write /istar/assets/name.jpg; "" shows initials
+# Ask each person before adding them. This file is public on GitHub.
+#
+# - name: Full Name
+#   group: Ph.D. students
+#   topic: What they work on
+#   photo: ""
+#   link: ""
+- name: Eman Hammad
+  group: Director
+  topic: Assistant Professor, Texas A&M University
+  photo: /assets/img/eman-hammad.jpg
+  link: /about/
+- name: Michael Mandulak
+  group: Postdoctoral researchers
+  topic: High-performance computing and graph algorithms
+  photo: ""
+  link: ""
+- name: Ibrahim Shahbaz
+  group: Ph.D. students
+  topic: Intelligent and resilient power systems
+  photo: ""
+  link: ""
+- name: Ahmad Alkhateeb
+  group: Ph.D. students
+  topic: "Ph.D. candidate: data-driven digital twins for power electronics"
+  photo: ""
+  link: ""
+- name: Omar Al-Refai
+  group: Ph.D. students
+  topic: Trustworthy AI and human-AI interaction
+  photo: ""
+  link: ""
+- name: Tonia Haikal
+  group: Ph.D. students
+  topic: Large-scale network security and AI-driven security
+  photo: ""
+  link: ""
+- name: Mahmoud Abouelyazid
+  group: Ph.D. students
+  topic: Intelligent multi-agent systems
+  photo: ""
+  link: ""
+- name: Benjamin Alcorn
+  group: M.S. students
+  topic: Resilience and safety of multi-agent systems
+  photo: ""
+  link: ""
+- name: Osama Desouky
+  group: Ph.D. students
+  topic: "Ph.D. candidate: advanced manufacturing resilience"
+  photo: ""
+  link: ""
+- name: Anthony Moyegun
+  group: Ph.D. students
+  topic: Cybersecurity education and workforce development
+  photo: ""
+  link: ""
+- name: William Hatcher
+  group: M.S. students
+  topic: "M.S. student and system engineer: co-simulation of networks and systems"
+  photo: ""
+  link: ""
+- name: Zachary Soldi
+  group: M.S. students
+  topic: Dynamic deception for cyber-physical systems
+  photo: ""
+  link: ""
+- name: Rex Worley
+  group: M.S. students
+  topic: Robotics security
+  photo: ""
+  link: ""
+- name: Avram Plager
+  group: M.S. students
+  topic: AI safety, security and oversight
+  photo: ""
+  link: ""
+- name: Danny Hernandes
+  group: M.S. students
+  topic: OT and ICS security
+  photo: ""
+  link: ""
+- name: Kalyan Adhikari
+  group: Undergraduate researchers
+  topic: 911 security testing
+  photo: ""
+  link: ""
+- name: Santhosh Chendil
+  group: M.S. students
+  topic: Robotic navigation and multi-robot coordination
+  photo: ""
+  link: ""
+- name: Aly Sarhan
+  group: M.S. students
+  topic: Embedded systems security and resilience
+  photo: ""
+  link: ""
+- name: Eric Siaba
+  group: Alumni
+  topic: 911 security testing
+  photo: ""
+  link: ""
+- name: Elise Esquitin
+  group: Alumni
+  topic: 911 security testing
+  photo: ""
+  link: ""
+- name: Isaac Lagoy
+  group: Alumni
+  topic: Explainable AI for power systems
+  photo: ""
+  link: ""
+- name: Sathvik Sankaranarayanan
+  group: Undergraduate researchers
+  topic: Process knowledge graphs for power systems
+  photo: ""
+  link: ""
+- name: Yunus Biçen
+  group: External collaborators
+  topic: "Düzce University: power systems and electricity markets"
+  photo: ""
+  link: ""
+- name: Nicholas Tey
+  group: Alumni
+  topic: Cyber RF intelligence
+  now: Johns Hopkins APL
+  photo: ""
+  link: ""
+- name: Luis Barajas
+  group: Alumni
+  topic: Resilient communication under interference
+  now: L3Harris
+  photo: ""
+  link: ""
+- name: Nafi Islam
+  group: Alumni
+  topic: Website administrator
+  now: JPMorganChase
+  photo: ""
+  link: ""
+- name: Colin Jeardoe
+  group: Alumni
+  topic: Resilient communication under interference
+  photo: ""
+  link: ""
+- name: Jonah Coffelt
+  group: Alumni
+  topic: Human-AI interaction
+  photo: ""
+  link: ""
+- name: Adam Le
+  group: Alumni
+  topic: Cybersecurity testing
+  photo: ""
+  link: ""

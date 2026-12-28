@@ -1,0 +1,9 @@
+---
+title: "Projects"
+permalink: /istar/projects/
+description: "Current and completed projects of the iSTAR Lab."
+---
+<h2>Current</h2>
+{% include projects.html status="current" %}
+{% assign done = site.data.istar.projects | where: "status", "completed" %}{% if done.size > 0 %}<h2>Completed</h2>
+{% include projects.html status="completed" %}{% endif %}

@@ -1,0 +1,1 @@
+<ul class="links">{% for l in site.data.profile.links %}<li>{% if l.url != "" %}<a href="{{ l.url | relative_url }}">{% include icon.html name=l.icon %}{{ l.label }}</a>{% else %}<span class="l">{% include icon.html name=l.icon %}<span>{{ l.label }} <small>(coming soon)</small></span></span>{% endif %}</li>{% endfor %}</ul>

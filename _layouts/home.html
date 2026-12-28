@@ -1,0 +1,57 @@
+---
+layout: default
+---
+{% assign me = site.data.profile %}{% assign lab = site.data.istar.lab %}
+<div class="intro"><div class="w">
+  <div class="duo">
+    <div class="id stackp">
+      <div class="who">{% include photo.html %}<div class="stackp"><h1>{{ me.name }}</h1>
+      <ul class="roles">{% for r in me.roles %}<li><strong>{{ r.title }}</strong>, {{ r.place | escape }}</li>{% endfor %}</ul></div></div>
+      <p class="lead">{{ me.short_bio }}</p>
+      {% include profile_links.html %}
+    </div>
+    {% include graphics/intro.svg %}
+  </div>
+</div></div>
+
+<section class="gold" aria-label="{{ lab.name }}"><div class="w duo">
+  <div class="lab stackp">
+    <h2><img class="logo" src="{{ lab.logo | relative_url }}" alt="{{ lab.name }}" width="1211" height="287"></h2>
+    <p class="lead">{{ lab.full_name }}</p>
+    <p>{{ lab.mission }}</p>
+    <div class="btns">
+      <a class="btn" href="{{ '/istar/' | relative_url }}">Visit iSTAR</a>
+      <a class="btn s" href="{{ '/istar/projects/' | relative_url }}">Projects</a>
+      <a class="btn s" href="{{ '/istar/team/' | relative_url }}">Team</a>
+      <a class="btn s" href="{{ '/istar/join/' | relative_url }}">Join us</a>
+      {% include lab_github.html %}
+    </div>
+  </div>
+  {% include graphics/lab.svg %}
+</div></section>
+
+<section class="w sec">
+  <h2>Career path</h2>
+  {% include career.html %}
+  <h2 class="next">Highlights</h2>
+  <ul class="high">{% for h in site.data.highlights %}<li><h3>{{ h.title }}</h3><p>{{ h.text | escape }}</p>{% if h.link and h.link != "" %}<p><a href="{{ h.link | relative_url }}">{{ h.link_label | default: "Read more" }}</a></p>{% endif %}</li>{% endfor %}</ul>
+</section>
+
+<div class="mist"><section class="w sec">
+  <div class="band">{% include graphics/layers.svg %}{% include graphics/network.svg %}{% include graphics/recovery.svg %}{% include graphics/rings.svg %}</div>
+  <div>
+    <h2>Recent news</h2>
+    {% include news.html limit=5 %}
+    <p class="more"><a class="btn s" href="{{ '/news/' | relative_url }}">All news</a></p>
+  </div>
+</section></div>
+
+<section class="w sec">
+  <h2>Explore</h2>
+  <ul class="cards">{% for c in site.data.explore %}<li><h3><a href="{{ c.url | relative_url }}">{{ c.title }}</a></h3><p>{{ c.text }}</p></li>{% endfor %}</ul>
+</section>
+
+<section class="mist"><div class="w sec">
+  <h2>Contact</h2>
+  {% include contact.html h="h3" %}
+</div></section>

@@ -1,0 +1,16 @@
+# HIGHLIGHTS on the home page. Keep four. "link" can stay empty.
+- title: Research funding
+  text: Principal investigator, 911 Resilience and Conformance Testing, U.S. Department of Homeland Security
+  link: ""
+- title: Recognition
+  text: Best Paper Award, second place, IEEE World Forum on Public Safety Technologies, 2026
+  link: https://arxiv.org/abs/2609.05739
+  link_label: Read the paper
+- title: Leadership
+  text: Director of SPARTA, a thematic lab on trusted AI for critical infrastructures
+  link: https://sparta.tamids.tamu.edu/
+  link_label: Visit SPARTA
+- title: Service
+  text: Co-chair of CRAI 2026, the first workshop on composable resilience for agentic AI
+  link: https://dsn2026.github.io/workshop_crai.html
+  link_label: Workshop page

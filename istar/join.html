@@ -1,0 +1,7 @@
+---
+title: "Join us"
+permalink: /istar/join/
+description: "How to join the iSTAR Lab."
+---
+<ul class="rows">{% for j in site.data.istar.lab.join %}<li><h2>{{ j.title }}</h2><p>{% include text.html t=j.text %}</p></li>{% endfor %}</ul>
+<p><a class="btn" href="mailto:{{ site.data.profile.email }}">Email {{ site.data.profile.name }}</a></p>

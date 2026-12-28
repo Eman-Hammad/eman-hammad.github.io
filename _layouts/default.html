@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if site.under_construction %}<meta name="robots" content="noindex">{% endif %}
+  {% seo %}
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/istar/assets/istar.css' | relative_url }}">
+  <noscript><style>.top nav,.sub ul{display:block!important}.open,.still{display:none!important}</style></noscript>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="{% if page.brand == 'istar' %}gold{% else %}mist{% endif %}"><div class="w">{% include header.html %}</div></div>
+  <main id="main">
+{{ content }}
+  </main>
+  {% include footer.html %}
+  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

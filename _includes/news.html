@@ -1,0 +1,1 @@
+<ul class="news">{% for n in site.data.news limit: include.limit %}{% assign d = n.date | append: "-01" %}<li><time datetime="{{ n.date }}">{{ d | date: "%B %Y" }}</time><span>{{ n.text | escape }}{% if n.link and n.link != "" %} <a href="{{ n.link | relative_url }}">{{ n.link_label | default: "Read more" }}</a>{% endif %}</span></li>{% endfor %}</ul>

@@ -1,0 +1,13 @@
+# COURSES. "link" can point to a syllabus or catalog page, or stay empty.
+- code: ESET 415 / ENTC 615
+  title: Advanced Network Systems and Security
+  level: Undergraduate core and graduate
+  link: ""
+- code: ESET 456
+  title: Embedded Sensors and IoT
+  level: Undergraduate technical elective
+  link: ""
+- code: ENTC 689
+  title: Applied Cyber-Physical Systems Security and Resilience
+  level: Graduate
+  link: ""

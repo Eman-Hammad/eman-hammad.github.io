@@ -1,0 +1,7 @@
+---
+title: "Teaching"
+permalink: /teaching/
+description: "Courses taught by Eman Hammad at Texas A&M University."
+---
+<h2>Courses</h2>
+<ul class="rows">{% for c in site.data.teaching %}<li><h3>{% if c.link != "" %}<a href="{{ c.link | relative_url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3><p>{{ c.code }}<br>{{ c.level }}</p></li>{% endfor %}</ul>

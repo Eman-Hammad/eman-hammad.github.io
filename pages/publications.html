@@ -1,0 +1,12 @@
+---
+title: "Publications"
+permalink: /publications/
+description: "Journal articles, conference papers and book chapters by Eman Hammad."
+---
+{% assign gs = site.data.profile.links | where: "icon", "scholar" | first %}<p>Also on <a href="{{ gs.url }}">Google Scholar</a>. Jump to <a href="#journals">journal articles</a>, <a href="#conferences">conference papers</a> or <a href="#chapters">book chapters</a>.</p>
+<h2 id="journals">Journal articles</h2>
+{% include publications.html type="journal" %}
+<h2 id="conferences">Conference papers</h2>
+{% include publications.html type="conference" %}
+<h2 id="chapters">Book chapters</h2>
+{% include publications.html type="chapter" %}

@@ -1,0 +1,10 @@
+# THE LAB. Everything about iSTAR lives in this folder and in the istar folder.
+name: iSTAR Lab
+full_name: innovations in Systems Trust and Resilience
+mission: We design security, trust and resilience into critical systems from the start, so they can withstand, adapt to and recover from disruption.
+logo: /istar/assets/istar-logo.png
+github: ""        # the lab's GitHub address, when you have it
+join:             # Join us page; delete a line to remove it, or add your own
+  - {title: Who we are looking for, text: "Curious, hands-on students who want to protect the systems we all rely on: power grids, emergency communications, robots and the AI inside them. We welcome Ph.D., M.S. and undergraduate students from engineering, computing and related fields."}
+  - {title: What to send, text: "Email your updated résumé and transcripts with a short note. Tell us which research area caught your eye, and one problem you would love to solve."}
+  - {title: What you will do, text: "You will work on real testbeds, learn alongside students at every level, and share your results in papers, posters and talks."}

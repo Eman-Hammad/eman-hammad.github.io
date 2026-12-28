@@ -1,0 +1,25 @@
+# SITE SETTINGS. After you save this file on GitHub, the site rebuilds by itself.
+title: Eman Hammad
+tagline: Texas A&M University
+description: Eman Hammad, Assistant Professor at Texas A&M University and director of the iSTAR Lab. Research on trustworthy, resilient autonomy for critical infrastructure.
+url: "https://eman-hammad.github.io"
+baseurl: ""
+lang: en
+timezone: America/Chicago
+
+# While this is true, search engines are asked not to list the site.
+# Change it to false when you are ready to be found.
+under_construction: true
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: {path: ""}
+    values: {layout: page, image: /assets/img/social-card.png}
+  # Every page in the istar folder gets the gold lab header.
+  - scope: {path: "istar"}
+    values: {brand: istar}
+
+exclude: [README.md, tools]

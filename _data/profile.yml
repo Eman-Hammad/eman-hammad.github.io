@@ -1,0 +1,37 @@
+# ABOUT YOU. Used in the header, home page, About, Contact and footer.
+name: Eman Hammad
+roles:            # shown under your name; copy a pair of lines to add one
+  - title: Assistant Professor
+    place: Engineering Technology and Industrial Distribution, Texas A&M University, and by courtesy, Electrical and Computer Engineering and Multidisciplinary Engineering
+  - title: Director
+    place: Innovations in Systems Trust and Resilience (iSTAR) Lab
+  - title: Director
+    place: SPARTA Thematic Lab, Texas A&M Institute of Data Science
+  - title: Senior Member
+    place: IEEE
+
+short_bio: Cybersecurity and resilience researcher with experience in industry and academia. My work advances trustworthy, resilient autonomy for power systems, communication networks, public safety and intelligent transportation, through security by design, risk-informed control and human-AI interaction.
+
+full_bio:         # About page; one item per paragraph
+  - Eman Hammad (Senior Member, IEEE) holds a PhD in Electrical and Computer Engineering from the University of Toronto and has considerable industrial experience. She is an Assistant Professor at Texas A&M University, where she directs the SPARTA Thematic Lab on Security, Privacy, and Trust of AI in Critical Infrastructures and the Innovations in Systems Trust and Resilience (iSTAR) Lab.
+  - Dr. Hammad's research advances trustworthy and resilient autonomy in cyber-physical critical infrastructures with applications in power systems, communication networks, public safety, and intelligent transportation. Her research integrates security-by-design, compositional trust, risk-informed distributed control, and human-AI interaction. She also leads CyberAI education initiatives.
+  - She co-chairs the IEEE Future Networks Security Working Group and the IEEE P1950.1 Standard for Communications Architectural Functional Framework for Smart Cities. She has chaired or co-chaired multiple conferences and workshops, most recently the 2026 DSN International Workshop on Composable Resilience for Agentic AI. She is an Associate Editor for IEEE Transactions on Industrial Cyber-Physical Systems.
+  - Dr. Hammad delivered numerous keynotes and invited talks on engineering resilience and security-by-design for critical infrastructures, and has received best-paper awards, best-poster awards, and a junior faculty award.
+
+photo: /assets/img/eman-hammad.jpg   # upload to assets/img, then write /assets/img/your-photo.jpg
+photo_alt: Portrait of Eman Hammad
+
+email: eman.hammad@tamu.edu
+office: Fermier Hall 301
+city: College Station, Texas
+# If you change university, edit these two lines and the first role above.
+college: College of Engineering
+university: Texas A&M University
+
+prospective_students: Want to help build technology that people can trust? Email me your updated résumé and transcripts, with a few lines on the research area that excites you most.
+
+links:            # an empty url shows the button as "coming soon"
+  - {label: Google Scholar, icon: scholar, url: "https://scholar.google.com/citations?user=_b0UD4cAAAAJ&hl=en"}
+  - {label: ORCID, icon: orcid, url: "https://orcid.org/0000-0001-6069-1550"}
+  - {label: LinkedIn, icon: linkedin, url: ""}
+  - {label: Email, icon: email, url: "mailto:eman.hammad@tamu.edu"}

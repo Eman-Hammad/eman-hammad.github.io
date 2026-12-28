@@ -1,0 +1,1 @@
+<ul class="areas">{% for a in site.data.istar.areas %}<li>{% case a.graphic %}{% when "rings" %}{% include graphics/rings.svg %}{% when "network" %}{% include graphics/network.svg %}{% when "recovery" %}{% include graphics/recovery.svg %}{% else %}{% include graphics/layers.svg %}{% endcase %}<h3>{{ a.title }}</h3><p>{% include text.html t=a.text %}</p></li>{% endfor %}</ul>

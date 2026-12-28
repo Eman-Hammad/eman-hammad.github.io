@@ -1,0 +1,24 @@
+# NEWS, newest first. The home page shows the first five; the News page shows all.
+# To add one: copy a block of four lines, paste it at the top, and change the text.
+#   date   year-month, such as "2027-01"
+#   link   award page, paper or PDF; leave "" if there is none
+- date: "2026-12"
+  text: NSF awarded our EAGER project, Psychological Well-Being of Engineering Students in the ChatGPT Era.
+  link: https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2642145
+  link_label: NSF award page
+- date: "2026-12"
+  text: Our survey, Human-AI Interactions and the Psychological Triad, was accepted in Computers in Human Behavior.
+  link: https://arxiv.org/pdf/2510.17753
+  link_label: Paper (PDF)
+- date: "2026-12"
+  text: Our paper, Characterizing the Value of Bandwidth for Learning Agents in Multi-Agent Communication, was accepted at AAMAS 2027.
+  link: ""
+  link_label: Paper (PDF)
+- date: "2026-09"
+  text: Our paper on resilient control loops for autonomous vehicles won the second-place Best Paper Award at IEEE WF-PST 2026.
+  link: https://arxiv.org/pdf/2609.05739
+  link_label: Paper (PDF)
+- date: "2026-09"
+  text: SCOPE-X, our NSF project with Merit Network, began.
+  link: https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2612015
+  link_label: NSF award page

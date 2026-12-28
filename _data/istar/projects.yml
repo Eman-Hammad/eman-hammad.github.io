@@ -1,0 +1,37 @@
+# PROJECTS. Move a project to status: completed when it ends.
+# List only awarded projects here. This file is public on GitHub.
+- title: 911 Resilience and Conformance Testing
+  sponsor: U.S. Department of Homeland Security
+  years: 2025 to 2027
+  role: Principal investigator
+  text: ""
+  link: ""
+  status: current
+- title: "EAGER: Psychological Well-Being of Engineering Students in the ChatGPT Era"
+  sponsor: National Science Foundation
+  years: 2027 to 2028
+  role: Co-principal investigator, with Noemi Mendoza Diaz (PI) and Kristy N. Cuthbert
+  text: ""
+  link: https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2642145
+  status: current
+- title: "SCOPE-X: Optimizing Merit's Network Telescope for High-Quality Large-Scale Datasets"
+  sponsor: National Science Foundation, with Merit Network
+  years: 2026 to 2029
+  role: Co-principal investigator
+  text: ""
+  link: https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2612015
+  status: current
+- title: "SPARTA: Security, Privacy, and Resilience for Trusted AI in Critical Infrastructures"
+  sponsor: Texas A&M Institute of Data Science
+  years: 2026 to 2028
+  role: Principal investigator
+  text: ""
+  link: https://sparta.tamids.tamu.edu/
+  status: current
+- title: "BranchMind: A Multi-Threaded AI Tutor with Cognitive Branching and Flow-Protected Conversations"
+  sponsor: Texas A&M Institute of Data Science
+  years: "2026"
+  role: Principal investigator
+  text: ""
+  link: ""
+  status: current

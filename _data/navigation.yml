@@ -1,0 +1,13 @@
+# TOP MENU, in order. An item with "children" becomes a drop-down.
+- {label: About, url: /about/}
+- {label: Research, url: /research/}
+- {label: Publications, url: /publications/}
+- label: iSTAR Lab
+  children:
+    - {label: About the lab, url: /istar/}
+    - {label: Projects, url: /istar/projects/}
+    - {label: Team, url: /istar/team/}
+    - {label: Join us, url: /istar/join/}
+- {label: Teaching, url: /teaching/}
+- {label: News, url: /news/}
+- {label: Contact, url: /contact/}

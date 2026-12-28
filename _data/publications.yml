@@ -1,0 +1,835 @@
+# PUBLICATIONS
+# To add one: copy a whole block (from "- title" to "link"), paste it at the top, and change the text.
+# The site groups them by type and year for you, so the order here does not matter.
+#   type    journal, conference or chapter
+#   status  leave "" once published; write "accepted" or "in press" before that
+#   link    DOI, publisher page or arXiv page; leave "" if there is none yet
+# List only published or accepted papers here. This file is public on GitHub.
+
+- title: "Characterizing the Value of Bandwidth for Learning Agents in Multi-Agent Communication"
+  authors: "Mahmoud Abouelyazid, Eman Hammad"
+  venue: "International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)"
+  year: 2027
+  type: conference
+  status: "accepted"
+  award: ""
+  link: ""
+
+- title: "Human-AI Interactions and the Psychological Triad: A Multi-Domain Survey of Cognitive, Behavioral, and Emotional Impacts"
+  authors: "Omar Al-Refai, Yadira Reyes, Celeste Riley, Eman Hammad"
+  venue: "Computers in Human Behavior"
+  year: 2026
+  type: journal
+  status: "accepted"
+  award: ""
+  link: "https://arxiv.org/abs/2510.17753"
+
+- title: "Thermal aging analysis of 138-kV underground XLPE cables considering renewable penetration, voltage regulation, and installation design: A Texas case study"
+  authors: "Yunus Biçen, Eman Hammad"
+  venue: "Sustainable Energy, Grids and Networks, 102399 (2026)"
+  year: 2026
+  type: journal
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Modeling Conflicting Incentives in Engineering Senior Capstone Projects: A Multi-Player Game Theory Approach"
+  authors: "Richard Q. Blackwell, Eman Hammad, Congrui Jin, Jisoo Park, Albert E. Patterson"
+  venue: "International Journal of Mechanical Engineering Education"
+  year: 2026
+  type: journal
+  status: "accepted"
+  award: ""
+  link: ""
+
+- title: "Artificial intelligence and additive manufacturing as a coupled design system: Rethinking inference, manufacturability, and design education"
+  authors: "Charul Chadha, Garth Crosby, Sabit Ekin, Mohamed Gharib, Eman Hammad, Congrui Jin, Ali Ahmad Malik, Noemi Mendoza Diaz, Calahan Mollan, Gaius Nzebuka, Vijitashwa Pandey, Jisoo Park, Monsuru Ramoni, Donggil Song, Bhaskar Vajipeyajula, Albert E. Patterson"
+  venue: "International Journal of AI for Material and Design"
+  year: 2026
+  type: journal
+  status: "accepted"
+  award: ""
+  link: ""
+
+- title: "Reading Lips: An Analytical Framework for Adversarial Passive Detection of Wireless Traffic in IoT Ecosystems"
+  authors: "Abdallah Farraj, Eman Hammad"
+  venue: "IEEE Access, 2025"
+  year: 2025
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/access.2025.3573249"
+
+- title: "Hardware and Software Methods for Secure Obfuscation and Deobfuscation: An In-Depth Analysis"
+  authors: "Dirar Abdul-Kareem Darweesh, Khaled Saleh, Omar Darwish, Eman Hammad, Fathi Amsaad"
+  venue: "Computers, 14, no. 7 (2025): 251"
+  year: 2025
+  type: journal
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Leveraging Explainable AI for LLM Text Attribution: Differentiating Human-written and Multiple LLM-generated Text"
+  authors: "Ayat Najjar, Huthaifa Ashqar, Omar Darwish, Eman Hammad"
+  venue: "Information, 16, no. 9 (2025): 767"
+  year: 2025
+  type: journal
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Noise-Based Active Defense Strategy for Mitigating Eavesdropping Threats in Internet of Things Environments"
+  authors: "Abdallah Farraj, Eman Hammad"
+  venue: "Computers, 14.1 (2024)"
+  year: 2024
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.3390/computers14010006"
+
+- title: "A Physical-Layer Security Cooperative Framework for Mitigating Interference and Eavesdropping Attacks in Internet of Things Environments"
+  authors: "Abdallah Farraj, Eman Hammad"
+  venue: "Sensors, 24.16 (2024): 5171"
+  year: 2024
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.3390/s24165171"
+
+- title: "Resilient Cooperative Microgrid Networks"
+  authors: "Eman Hammad"
+  venue: "IEEE Transactions on Industrial Informatics 16 (3), pp 1539-1548, 2019"
+  year: 2019
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/tii.2019.2933571"
+
+- title: "Mitigating Attacks with Nonlinear Dynamics on Actuators in Cyber-Physical Mechatronic Systems"
+  authors: "Mohammad Al Janaideh, Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "IEEE Transactions on Industrial Informatics 15 (9), pp 4845-4856, 2019"
+  year: 2019
+  type: journal
+  status: ""
+  award: ""
+  link: ""
+
+- title: "On Cyber-Physical Coupling and Distributed Control in Smart Grids"
+  authors: "Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "IEEE Transactions on Industrial Informatics 15 (8), pp 4418-4429, 2019"
+  year: 2019
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/tii.2018.2890002"
+
+- title: "Implementation and development of an offline co-simulation testbed for studies of power systems cyber security and control verification"
+  authors: "Eman Hammad, Mellitus Ezeme, Abdallah Farraj"
+  venue: "International Journal of Electrical Power & Energy Systems 104 (2019): 817-826"
+  year: 2019
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1016/j.ijepes.2018.07.058"
+
+- title: "A Storage-Based Multiagent Regulation Framework for Smart Grid Resilience"
+  authors: "Abdallah Farraj, Eman Hammad, Deepa Kundur"
+  venue: "IEEE Transactions on Industrial Informatics 14 (9), pp 3859-3869, 2018"
+  year: 2018
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/tii.2018.2789448"
+
+- title: "On Effective Virtual Inertia of Storage-Based Distributed Control for Transient Stability"
+  authors: "Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "IEEE Transactions on Smart Grid 10 (1), pp 327-336, 2017"
+  year: 2017
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/tsg.2017.2738633"
+
+- title: "A Distributed Control Paradigm for Smart Grid to Address Attacks on Data Integrity and Availability"
+  authors: "Abdallah Farraj, Eman Hammad, Deepa Kundur"
+  venue: "IEEE Transactions on Signal and Information Processing over Networks, no. 1 (2017): 70-81"
+  year: 2017
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/tsipn.2017.2723762"
+
+- title: "A Class of Switching Exploits Based on Inter-Area Oscillations"
+  authors: "Eman Hammad, Ahmed Khalil, Abdallah Farraj, Deepa Kundur, Reza Iravani"
+  venue: "IEEE Transactions on Smart Grid, 2017, 9(5), 4659-4668"
+  year: 2017
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/tsg.2017.2666046"
+
+- title: "A Cyber-Enabled Stabilizing Control Scheme for Resilient Smart Grid Systems"
+  authors: "Abdallah Farraj, Eman Hammad, Deepa Kundur"
+  venue: "IEEE Transactions on Smart Grid, 2016, 7(4), 1856-1865"
+  year: 2016
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/tsg.2015.2439580"
+
+- title: "On the Impact of Cyber Attacks on Data Integrity in Storage-Based Transient Stability Control"
+  authors: "Abdallah Farraj, Eman Hammad, Deepa Kundur"
+  venue: "IEEE Transactions on Industrial Informatics, vol. 13, no. 6, pp. 3322–3333, December 2017"
+  year: 2017
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/tii.2017.2720679"
+
+- title: "On the Use of Energy Storage Systems and Linear Feedback Optimal Control for Transient Stability"
+  authors: "Abdallah Farraj, Eman Hammad, Deepa Kundur"
+  venue: "IEEE Transactions on Industrial Informatics, vol. 13, no. 4, pp. 1575–1585, August 2017"
+  year: 2017
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/tii.2016.2632760"
+
+- title: "A Cyber-Physical Control Framework for Transient Stability in Smart Grids"
+  authors: "Abdallah Farraj, Eman Hammad, Deepa Kundur"
+  venue: "IEEE Transactions on Smart Grid, vol. 9, no. 2, pp. 1205–1215, March 2018"
+  year: 2018
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/tsg.2016.2581588"
+
+- title: "A Game-Theoretic Analysis of Cyber Switching Attacks and Mitigation in Smart Grid Systems"
+  authors: "Abdallah Farraj, Eman Hammad, Ashraf Al Daoud, Deepa Kundur"
+  venue: "IEEE Transactions on Smart Grid, vol. 7, no. 4, pp. 1846–1855, July 2016"
+  year: 2016
+  type: journal
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/tsg.2015.2440095"
+
+- title: "Renewable-Driven Price Spreads in the ERCOT Real-Time Market: Insights for VPP Integration"
+  authors: "Yunus Biçen, Eman Hammad"
+  venue: "IEEE TPEC 2027"
+  year: 2027
+  type: conference
+  status: "accepted"
+  award: ""
+  link: ""
+
+- title: "GSETS: Gaussian Smoothed Efficient Transition Sampling for Data-Driven Digital Twin Models"
+  authors: "Ahmad Al-Khateeb, Naheel Kamal, Eman Hammad, Sertac Bayhan, Haitham Abu-Rub"
+  venue: "IEEE IECON 2026"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Towards Cyber-Physical Cognition: A Unified Ontology-Driven Knowledge Graph for Real-Time Autonomous Grid Operations"
+  authors: "Sathvik Sankaranarayanan, Michael Mandulak, Ibrahim Shahbaz, Eman Hammad"
+  venue: "IEEE IECON 2026"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Duck-Duck-No-Goose: Slow-Drift Threshold Poisoning of Adaptive Anomaly Detection in Digital Substations"
+  authors: "Lewis Heuermann, Eman Hammad"
+  venue: "IEEE IECON 2026"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Resilient Control Loops in Autonomous Vehicles Under Adversarial Jamming via Spectral Perception and Network-Layer Failover"
+  authors: "Luis Barajas, Colin Jeardoe, Jaewon Kim, Eman Hammad"
+  venue: "2026 IEEE World Forum on Public Safety Technologies (WF-PST2026)"
+  year: 2026
+  type: conference
+  status: ""
+  award: "Best Paper Award, second place"
+  link: "https://arxiv.org/abs/2609.05739"
+
+- title: "Spatially Keyless Covert Communication Under Adversarial Angular Uncertainty"
+  authors: "Nicholas Tey, Eman Hammad"
+  venue: "2026 IEEE World Forum on Public Safety Technologies (WF-PST2026)"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Practical Zero-Trust for Mission-Critical Robotic Fleets Via Hardware Attestation and Packet Timing Watermarking"
+  authors: "Ryne Gonzales, Ethan Liesdyanto, Rex Worley, Michael Frederick, Jaewon Kim, Eman Hammad"
+  venue: "2026 IEEE World Forum on Public Safety Technologies (WF-PST2026)"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Empirical Evaluation of Cross-Carrier MCPTT & OTT MCX Interoperability in High-Density Environments"
+  authors: "Eman Hammad, Derek Ladd, Sridhar Kowdley, Michael Fox, Walt Magnussen"
+  venue: "2026 IEEE World Forum on Public Safety Technologies (WF-PST2026)"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.48550/arxiv.2608.19554"
+
+- title: "Federated Physics-Grounded Reinforcement Learning for Distributed Stability Control in Smart Grids"
+  authors: "Omar Al-Refai, Ibrahim Shahbaz, Adam Husseinat, Eman Hammad"
+  venue: "2026 IEEE SmartGridComm"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Parameters Overshadowed by Price Lags: Loads, Climate, and Calendar Effects in ERCOT Day-Ahead Price Formation"
+  authors: "Yunus Biçen, Eman Hammad"
+  venue: "2026 IEEE SmartGridComm"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Inertia-Informed Federated Learning Control Framework for Distributed Smart Grid Resilience"
+  authors: "Ibrahim Shahbaz, Omar Al-Refai, Eman Hammad"
+  venue: "2026 IEEE SmartGridComm"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/smartgridcomm69338.2026.11801799"
+
+- title: "Causal Structural Dynamic Graph Learning for Online Transient Stability Trajectory Prediction in Power Systems"
+  authors: "Ibrahim Shahbaz, Omar Al-Refai, Isaac Lagoy, Ahmad Al-Khateeb, Sathvik Sankaranarayanan, Eman Hammad"
+  venue: "2026 IEEE SmartGridComm"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "An Interpretable Federated Learning Control Framework Design for Smart Grid Resilience"
+  authors: "Ibrahim Shahbaz, Eman Hammad"
+  venue: "2026 IEEE Power and Energy Society (PES) Transmission and Distribution Conference and Exhibition (T&D2026)"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/td48022.2026.11562857"
+
+- title: "Integrating Emerging Technologies and Progressive Pedagogy in a Modern Embedded Systems and IoT Course"
+  authors: "Eman Hammad"
+  venue: "2026 ASEE Gulf South West Conference (ASEE GSW26)"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.18260/1-2--58060"
+
+- title: "DARRMS - An Efficient Algorithm for Dynamic Attention Radius in Resource-Constrained Multi-Agent Systems"
+  authors: "Benjamin Alcorn, Eman Hammad"
+  venue: "2026 American Control Conference (ACC2026)"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.48550/arxiv.2606.12614"
+
+- title: "SCALE-COMM: Shared, Contrastively-Aligned Latent Embeddings for MARL Communication"
+  authors: "Mahmoud Abouelyazid, Eman Hammad"
+  venue: "2026 IEEE Intelligent Vehicles Conference (IV2026)"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/iv66570.2026.11623838"
+
+- title: "A Cross-Country Techno-Economic Comparison of Data Center Waste Heat Recovery"
+  authors: "Yunus Biçen, Ali Etem Gürel, Eman Hammad"
+  venue: "2026 IEEE Texas Power & Energy Conference (TPEC26)"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Evaluating Interpretable Kolmogorov–Arnold Network Controllers for Smart Grid Resilience"
+  authors: "Ibrahim Shahbaz, Isaac Lagoy, Omar Al-Refai, Eman Hammad"
+  venue: "2026 IEEE Texas Power & Energy Conference (TPEC26)"
+  year: 2026
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Situational Awareness for Safe and Robust Multi-Agent Interactions Under Uncertainty"
+  authors: "Benjamin Alcorn, Eman Hammad"
+  venue: "2025 IEEE World Forum on Public Safety Technologies (WF-PST25)"
+  year: 2025
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/wf-pst65083.2025.00012"
+
+- title: "Characterizing Large-Scale Adversarial Activities Through Large-Scale Honey-Nets"
+  authors: "Tonia Haikal, Eman Hammad, Shereen Ismail"
+  venue: "2025 IEEE 16th Annual Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON), pp. 0771-0776. IEEE, 2025"
+  year: 2025
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/uemcon67449.2025.11267576"
+
+- title: "Merit Network Telescope: Processing and Initial Insights From Nearly 20 Years of Darknet Traffic for Cybersecurity Research"
+  authors: "Shereen Ismail, Eman Hammad, Salah Dandan, William Hatcher, Ammar Alomari"
+  venue: "2025 IEEE 16th Annual Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON), pp. 0873-0879. IEEE, 2025"
+  year: 2025
+  type: conference
+  status: ""
+  award: "Best Paper Award"
+  link: "https://doi.org/10.1109/uemcon67449.2025.11267522"
+
+- title: "A Comparative Study of Packet Capture Tools for Reliable Network Telescope Traffic Collection"
+  authors: "Shereen Ismail, Eman Hammad, Salah Dandan, William Hatcher, Ammar Alomari"
+  venue: "2025 IEEE 16th Annual Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON), pp. 0880-0885. IEEE, 2025"
+  year: 2025
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "By-Design: Ethical Safeguards and Behavioral Psychology Competencies, A Survey of Undergraduate Engineering Majors"
+  authors: "Virginia Pederson, Pierre Atieh, Celeste Riley, Eman Hammad"
+  venue: "2025 American Society for Engineering Education Annual Conference (ASEE2025), Montreal, Canada"
+  year: 2025
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Slice Profile Manager: O-RAN-Based Optimization of Slice Profiles using Reinforcement Learning"
+  authors: "Jaswanth S.R. Mallu, Tarun Rao Keshabhoina, Eman Hammad, Aloizio Da Silva"
+  venue: "2024 IEEE Future Network World Forum (FNWF24)"
+  year: 2024
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Towards Holochain-Based Adaptive Trust Management in Social Internet of Vehicles"
+  authors: "Shereen Ismail, Eman Hammad, Razi Iqbal"
+  venue: "2025 IEEE 15th Annual Computing and Communication Workshop and Conference (CCWC)"
+  year: 2025
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/ccwc62904.2025.10903825"
+
+- title: "Enhancing Cybersecurity in Industrial Internet of Things: Machine Learning-based Approaches for Cyber-attack Detection in a Realworld Testbed Environment"
+  authors: "Cayden Cather, Eman Hammad, Yuehua Wang"
+  venue: "World Congress in Computer Science, Computer Engineering & Applied Computing, Springer Nature Switzerland, 2024"
+  year: 2024
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Towards an Automated Cybersecurity Risk Assessment of Next Generation Emergency Communication Networks - NG911"
+  authors: "Colten Van Voorhis, Tag Kalat, William Hatcher, Yuehua Wang, Eman Hammad"
+  venue: "2024 IEEE Public Safety World Forum (WF-PST24)"
+  year: 2024
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Demystifying Cybersecurity Experiential Learning for Operational Technologies (OT) and Industrial Control Systems (ICS)"
+  authors: "Eman Hammad, Connor McLaren, Justin Leiden"
+  venue: "2024 ASEE-GSW"
+  year: 2024
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.18260/1-2--45370"
+
+- title: "Towards Zero-Trust VoIP Architecture: A Testbed Implementation, Approach and Lessons Learned"
+  authors: "Michael Fox, Eman Hammad, Walt Magnussen, Henning Schulzrinne"
+  venue: "2023 IEEE Future Networks World Forum (FNWF23)"
+  year: 2023
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "IP Multimedia Subsystem (IMS) Security: A Review and Testbed Implementation"
+  authors: "Michael Fox, Eman Hammad, Walt Magnussen"
+  venue: "2023 IEEE Future Networks World Forum (FNWF23)"
+  year: 2023
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/fnwf58287.2023.10520565"
+
+- title: "Ethical Safeguards & Behavioral Psychology Competencies: A Framework for Computer Science Capstone Project Design"
+  authors: "Pierre Atieh, Eman Hammad, Celeste Riley"
+  venue: "2023 IEEE Frontiers in Education Conference (FIE23)"
+  year: 2023
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/fie58773.2023.10343178"
+
+- title: "CyberExpert: Towards an Automated Framework for Cybersecurity Expertise Acquisition and Mastery"
+  authors: "William Hatcher, Truman Brown, Tyler Harrison, Eman Hammad"
+  venue: "2023 IEEE Frontiers in Education Conference (FIE23)"
+  year: 2023
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Soft-Trust Based Architecture for NextG IIoT/IoET Security, Authentication and Authorization"
+  authors: "Nickolas Garcia, Eman Hammad, Abdallah Farraj"
+  venue: "2023 IEEE Texas Power & Energy Conference (TPEC)"
+  year: 2023
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/tpec56611.2023.10078555"
+
+- title: "Autonomous/Autonomic Networking (AN): Federations and Governance of ANs, Progress & Open Challenges in Standards"
+  authors: "Ranganai Chaparadza, Muslim Elkotob, Benoit Radier, Tayeb Ben Meriem, Eman Hammad, Taesang Choi"
+  venue: "2022 IEEE Future Network World Forum (FNWF)"
+  year: 2022
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "A Learning-Based Zero-Trust Architecture for 6G and Future Networks"
+  authors: "Michael A. Enright, Eman Hammad, Ashutosh Dutta"
+  venue: "2022 IEEE Future Network World Forum (FNWF)"
+  year: 2022
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/fnwf55208.2022.00020"
+
+- title: "Holistic Performance Benchmarking in Power Systems with Distributed Control under Disruptive Cyberattacks"
+  authors: "Payam R. Badr, Behnaz Papari, Austin Robison, Christopher S. Edrington, Ahmed Abulebdah, Mustafa Alparslan Zehir, Eman Hammad"
+  venue: "2022 IEEE Transportation Electrification Conference & Expo (ITEC), pp. 640-646. IEEE, 2022"
+  year: 2022
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "An Engineering Process Framework for Cybersecurity Incident Response Assessment"
+  authors: "Robert L. Freas, Heather F. Adair, Eman Hammad"
+  venue: "6th International Workshop on Privacy, data Assurance, Security Solutions for Internet of Things (PASS4IoT 2022)"
+  year: 2022
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Towards Goal-Oriented Experiential Learning for Cybersecurity Programs"
+  authors: "Eman Hammad, John Romero, James Nelson"
+  venue: "American Society for Engineering Education (ASEE) 2022 Annual Conference, Minneapolis, Minnesota, June 26-29, 2022"
+  year: 2022
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.18260/1-2--41687"
+
+- title: "A Physical-Layer Security Approach for IoT Against Jamming Interference Attacks"
+  authors: "Eman Hammad, Abdallah Farraj"
+  venue: "2021 IEEE Canadian Conference on Electrical and Computer Engineering (CCECE), virtual, 12-17 September 2021"
+  year: 2021
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/ccece53047.2021.9569143"
+
+- title: "A Game-Theoretic Approach for Uncoordinated Access to Cognitive Resources"
+  authors: "Abdallah Farraj, Eman Hammad"
+  venue: "2021 IEEE Canadian Conference on Electrical and Computer Engineering (CCECE), virtual, 12-17 September 2021"
+  year: 2021
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/ccece53047.2021.9569107"
+
+- title: "A Deep-Defense Approach for Next-Gen Cyber-Resilient Inter-Dependent Critical Infrastructure Systems"
+  authors: "Eman Hammad, Abhijit Nag, Anitha Chennamaneni, Mohsen Aghashani, Erdogan Dogdu"
+  venue: "2021 Resilience Week (RWS), virtual, 18-21 October 2021"
+  year: 2021
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/rws52686.2021.9611790"
+
+- title: "5G Security Challenges and Opportunities, a System View"
+  authors: "Ashutosh Dutta, Eman Hammad"
+  venue: "IEEE 5G World Forum, virtual, 10-12 September 2020"
+  year: 2020
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Fundamental Limits on Communication Latency for Distributed Control via Electromechanical Waves"
+  authors: "Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "IEEE International Conference on Communications (ICC), pp. 1–6, Paris, France, 23 May 2017"
+  year: 2017
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/icc.2017.7996942"
+
+- title: "Impact of Cyber Attacks on Data Integrity in Transient Stability Control"
+  authors: "Abdallah Farraj, Eman Hammad, Deepa Kundur"
+  venue: "Workshop on Cyber-Physical Security and Resilience in Smart Grids (CPSR-SG), pp. 29–34, Pittsburgh, PA, USA, 21 April 2017"
+  year: 2017
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1145/3055386.3055387"
+
+- title: "Implementation of an Offline Co-Simulation Test-bed for Cyber Security and Control Verification"
+  authors: "Eman Hammad, Mellitus Ezeme, Deepa Kundur"
+  venue: "2016 IEEE Global Communications Conference: Workshops: Cyber-Physical Smart Grid Security and Resilience, Washington, DC, USA, 2016"
+  year: 2016
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/glocomw.2016.7848929"
+
+- title: "Mitigating Link Insecurities in Smart Grids via QoS Multi-Constraint Routing"
+  authors: "Eman Hammad, Jinjing Zhao, Abdallah Farraj, Deepa Kundur"
+  venue: "IEEE International Conference on Communications (ICC), pp. 380–386, Kuala Lumpur, Malaysia, 23–27 May 2016"
+  year: 2016
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/iccw.2016.7503817"
+
+- title: "Enhancing the Performance of Controlled Distributed Energy Resources in Noisy Communication Environments"
+  authors: "Abdallah Farraj, Eman Hammad, Deepa Kundur"
+  venue: "IEEE Canadian Conference on Electrical and Computer Engineering (CCECE), pp. 1–4, Vancouver, BC, Canada, 15–18 May 2016"
+  year: 2016
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/ccece.2016.7726806"
+
+- title: "Investigating the Impact of Intrusion Detection System Performance on Communication Latency and Power System Stability"
+  authors: "Harris Chan, Eman Hammad, Deepa Kundur"
+  venue: "2016 Workshop on Communications, Computation and Control for Resilient Smart Energy Systems, Waterloo, Ontario, Canada"
+  year: 2016
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1145/2939940.2939946"
+
+- title: "A Systematic Approach to Delay-Adaptive Control Design for Smart Grids"
+  authors: "Abdallah Farraj, Eman Hammad, Deepa Kundur"
+  venue: "IEEE International Conference on Smart Grid Communications (SmartGridComm), pp. 768–773, Miami, FL, USA, 2–5 November 2015"
+  year: 2015
+  type: conference
+  status: ""
+  award: "Best Paper Award"
+  link: "https://doi.org/10.1109/smartgridcomm.2015.7436394"
+
+- title: "Tuning Out of Phase: Resonance Attacks"
+  authors: "Eman Hammad, Ahmed Khalil, Abdallah Farraj, Deepa Kundur, Reza Iravani"
+  venue: "IEEE International Conference on Smart Grid Communications (SmartGridComm), pp. 491–496, Miami, FL, USA, 2–5 November 2015"
+  year: 2015
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/smartgridcomm.2015.7436348"
+
+- title: "Network-Aware QoS Routing for Smart Grids Using Software Defined Networks"
+  authors: "Jinjing Zhao, Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "International Conference on Smart Grids for Smart Cities (SGSC), pp. 384–394, Toronto, ON, Canada, 13–14 October 2015"
+  year: 2015
+  type: conference
+  status: ""
+  award: "Top paper by reviewer score"
+  link: ""
+
+- title: "Paradigms and Performance of Distributed Cyber-Enabled Control Schemes for the Smart Grid"
+  authors: "Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "IEEE Power and Energy Society General Meeting (PESGM), pp. 1–5, Denver, CO, USA, 26–30 July 2015"
+  year: 2015
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/pesgm.2015.7286411"
+
+- title: "Robustness Analysis of Feedback Linearization Distributed Control Schemes in Smart Grid Systems"
+  authors: "Abdallah Farraj, Eman Hammad, Deepa Kundur"
+  venue: "IEEE Power and Energy Society General Meeting (PESGM), pp. 1–5, Denver, CO, USA, 26–30 July 2015"
+  year: 2015
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/pesgm.2015.7285954"
+
+- title: "Frequency-Stabilizing Control Scheme for Islanded Microgrids"
+  authors: "Fahimeh Kazempour, Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "IEEE Power and Energy Society General Meeting (PESGM), pp. 1–5, Denver, CO, USA, 26–30 July 2015"
+  year: 2015
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Cooperative Microgrid Networks for Remote and Rural Areas"
+  authors: "Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "IEEE Canadian Conference on Electrical and Computer Engineering (CCECE), pp. 1572–1577, Halifax, NS, Canada, 3–6 May 2015"
+  year: 2015
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/ccece.2015.7129515"
+
+- title: "On Using Distributed Control Schemes to Mitigate Switching Attacks in Smart Grids"
+  authors: "Abdallah Farraj, Eman Hammad, Deepa Kundur"
+  venue: "IEEE Canadian Conference on Electrical and Computer Engineering (CCECE), pp. 1578–1582, Halifax, NS, Canada, 3–6 May 2015"
+  year: 2015
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/ccece.2015.7129516"
+
+- title: "On the Effects of Distributed Control Area Design for the Stabilization of Cyber-Enabled Smart Grids"
+  authors: "Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "IEEE Workshop on Modeling and Simulation of Cyber-Physical Energy Systems (MSCPES), pp. 1–6, Seattle, WA, USA, 13–17 April 2015"
+  year: 2015
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/mscpes.2015.7115394"
+
+- title: "A Cyber-Enabled Stabilizing Controller for Resilient Smart Grid Systems"
+  authors: "Abdallah Farraj, Eman Hammad, Deepa Kundur"
+  venue: "IEEE Conference on Innovative Smart Grid Technologies (ISGT), pp. 1–5, Washington, DC, USA, 17–20 February 2015"
+  year: 2015
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/isgt.2015.7131838"
+
+- title: "Grid-Independent Cooperative Microgrid Networks with High Renewable Penetration"
+  authors: "Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "IEEE Conference on Innovative Smart Grid Technologies (ISGT), pp. 1–5, Washington, DC, USA, 17–20 February 2015"
+  year: 2015
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/isgt.2015.7131865"
+
+- title: "A Resilient Feedback Linearization Control Scheme for Smart Grids under Cyber-Physical Disturbances"
+  authors: "Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "IEEE Conference on Innovative Smart Grid Technologies (ISGT), pp. 1–5, Washington, DC, USA, 17–20 February 2015"
+  year: 2015
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/isgt.2015.7131787"
+
+- title: "Performance of Flocking-Based Control Schemes in Smart Grid Applications"
+  authors: "Abdallah Farraj, Eman Hammad, Jin Wei, Deepa Kundur, Karen Butler-Purry"
+  venue: "IEEE Global Conference on Signal and Information Processing (GlobalSIP), pp. 233–237, Atlanta, GA, USA, 3–5 December 2014"
+  year: 2014
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/globalsip.2014.7032113"
+
+- title: "A Game-Theoretic Control Approach to Mitigate Cyber Switching Attacks in Smart Grid Systems"
+  authors: "Abdallah Farraj, Eman Hammad, Ashraf Al Daoud, Deepa Kundur"
+  venue: "IEEE International Conference on Smart Grid Communications (SmartGridComm), pp. 964–969, Venice, Italy, 3–6 November 2014"
+  year: 2014
+  type: conference
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1109/smartgridcomm.2014.7007772"
+
+- title: "Simplified Implementation and Control of a Flywheel Energy System for Microgrid Applications"
+  authors: "Pranav Pattabi, Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "IEEE Global Conference on Signal and Information Processing (GlobalSIP), pp. 1–5, Montreal, QC, Canada, 14–16 November 2017"
+  year: 2017
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "IEC-61850 GOOSE Traffic Generation and Modeling"
+  authors: "Omar Hegazi, Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "IEEE Global Conference on Signal and Information Processing (GlobalSIP), pp. 1–5, Montreal, QC, Canada, 14–16 November 2017"
+  year: 2017
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Reactance Perturbation for Enhancing Detection of FDI Attacks in Power System State Estimation"
+  authors: "Chensheng Liu, Min Zhou, Jing Wu, Chengnian Long, Abdallah Farraj, Eman Hammad, Deepa Kundur"
+  venue: "IEEE Global Conference on Signal and Information Processing (GlobalSIP), pp. 1–5, Montreal, QC, Canada, 14–16 November 2017"
+  year: 2017
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Communication Links Vulnerability Model for Cyber Security Mitigation"
+  authors: "Eman Hammad, Abdallah Farraj, Deepa Kundur"
+  venue: "International Conference on Ad Hoc Networks (ADHOCNETS) Workshop on Practical Ad Hoc Network Security and Vulnerability, pp. 285–296, Ottawa, ON, Canada, 26–27 September 2016"
+  year: 2016
+  type: conference
+  status: ""
+  award: ""
+  link: ""
+
+- title: "A Game-Theoretic Approach to Information Availability in IoT Networks"
+  authors: "Abdallah Farraj, Eman Hammad"
+  venue: "Internet of Things Security and Privacy, CRC Press, pp 165-187"
+  year: 2018
+  type: chapter
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1201/9781003199410-7"
+
+- title: "Information Security During Interference Attacks"
+  authors: "Abdallah Farraj, Eman Hammad"
+  venue: "Internet of Things Security and Privacy, CRC Press"
+  year: 2018
+  type: chapter
+  status: ""
+  award: ""
+  link: ""
+
+- title: "Risk-Aware Cyber-Physical Control for Resilient Smart Cities"
+  authors: "Eman Hammad, Abdallah Farraj"
+  venue: "Cyberphysical Smart Cities Infrastructures: Optimal Operation and Intelligent Decision Making, 2022, pp 95-122"
+  year: 2022
+  type: chapter
+  status: ""
+  award: ""
+  link: "https://doi.org/10.1002/9781119748342.ch6"

@@ -1,0 +1,14 @@
+# RESEARCH AREAS, shown on Research and on the lab page.
+#   graphic   layers, network, recovery or rings
+- title: Security by design
+  text: "How do we build security into critical systems from day one, instead of adding it afterward? We develop testing, validation and defense methods for power grids, emergency communications and industrial IoT."
+  graphic: rings
+- title: Compositional trust
+  text: "When many devices, networks and AI agents work together, what makes the whole trustworthy? We study how oversight, interpretability and careful orchestration build trust in AI-driven systems."
+  graphic: layers
+- title: Risk-informed distributed control
+  text: "How can connected systems keep running safely when something fails or comes under attack? We model how physical and cyber layers depend on each other, and use those models to help systems adapt and recover."
+  graphic: recovery
+- title: Human-AI interaction
+  text: "How can people and AI make good decisions together? We study teams that mix humans and AI, and how working with AI affects the people who operate critical systems, including their digital wellbeing."
+  graphic: network
