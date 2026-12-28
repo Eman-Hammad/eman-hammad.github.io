@@ -1,12 +1,14 @@
 # ABOUT YOU. Used in the header, home page, About, Contact and footer.
 name: Eman Hammad
-roles:            # shown under your name; copy a pair of lines to add one
+roles:            # shown under your name; copy a block to add one; "url" is optional
   - title: Assistant Professor
     place: Engineering Technology and Industrial Distribution, Texas A&M University, and by courtesy, Electrical and Computer Engineering and Multidisciplinary Engineering
   - title: Director
     place: Innovations in Systems Trust and Resilience (iSTAR) Lab
+    url: /istar/
   - title: Director
-    place: SPARTA Thematic Lab, Texas A&M Institute of Data Science
+    place: SPARTA Thematic Lab, Texas A&M Institute of Data Science (TAMIDS)
+    url: https://sparta.tamids.tamu.edu/
   - title: Senior Member
     place: IEEE
 

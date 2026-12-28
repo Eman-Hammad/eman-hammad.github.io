@@ -1,5 +1,5 @@
-{% assign me = site.data.profile %}<ul class="reach">
+{% assign me = site.data.profile %}<ul class="reach{% if include.short %} two{% endif %}">
   <li><{{ include.h }}>Email</{{ include.h }}><p><a href="mailto:{{ me.email }}">{{ me.email }}</a></p></li>
   <li><{{ include.h }}>Office</{{ include.h }}><p>{{ me.office }}<br>{{ me.university | escape }}<br>{{ me.city }}</p></li>
-  <li><{{ include.h }}>Prospective students</{{ include.h }}><p>{% include text.html t=me.prospective_students %}</p></li>
+  {% unless include.short %}<li><{{ include.h }}>Prospective students</{{ include.h }}><p>{% include text.html t=me.prospective_students %}</p><p><a href="{{ "/contact/#join" | relative_url }}">How to join</a></p></li>{% endunless %}
 </ul>

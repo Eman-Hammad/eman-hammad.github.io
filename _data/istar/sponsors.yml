@@ -1,0 +1,14 @@
+# SPONSORS. Each project names its sponsors by the short code on the left.
+#   badge   the short text in the box
+#   logo    leave "" to show the text box. To show a logo, upload it to istar/assets
+#           and write /istar/assets/file.png. Use only logos the sponsor lets you use:
+#           NSF allows its awardees; DHS, CISA and the Air Force (AFRL) need written permission.
+NSF:    {badge: NSF, name: National Science Foundation, logo: ""}
+DHS:    {badge: DHS, name: U.S. Department of Homeland Security, logo: ""}
+CISA:   {badge: CISA, name: Cybersecurity and Infrastructure Security Agency, logo: ""}
+AFRL:   {badge: AFRL, name: Air Force Research Laboratory, logo: ""}
+TAMIDS: {badge: TAMIDS, name: Texas A&M Institute of Data Science, logo: ""}
+GCRI:   {badge: GCRI, name: Texas A&M Global Cyber Research Institute, logo: ""}
+TAMU:   {badge: TAMU, name: Texas A&M University, logo: ""}
+TEES:   {badge: TEES, name: Texas A&M Engineering Experiment Station, logo: ""}
+ETAMU:  {badge: ETAMU, name: "East Texas A&M University (formerly Texas A&M University–Commerce)", logo: ""}

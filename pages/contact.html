@@ -1,6 +1,9 @@
 ---
-title: "Contact"
+title: "Contact and join us"
 permalink: /contact/
-description: "How to reach Eman Hammad."
+description: "How to reach Eman Hammad and how to join the iSTAR Lab."
 ---
-{% include contact.html h="h2" %}
+{% include contact.html h="h2" short=true %}
+<h2 id="join">Join the {{ site.data.istar.lab.name }}</h2>
+<ul class="rows">{% for j in site.data.istar.lab.join %}<li><h3>{{ j.title }}</h3><p>{% include text.html t=j.text %}</p></li>{% endfor %}</ul>
+<p><a class="btn" href="mailto:{{ site.data.profile.email }}">Email {{ site.data.profile.name }}</a></p>

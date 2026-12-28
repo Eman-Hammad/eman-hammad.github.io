@@ -1,0 +1,1 @@
+<ul class="high">{% for h in site.data.highlights limit: include.limit %}<li><h3>{{ h.title }}</h3><p>{{ h.text | escape }}</p>{% if h.link and h.link != "" %}<p><a href="{{ h.link | relative_url }}">{{ h.link_label | default: "Read more" }}</a></p>{% endif %}</li>{% endfor %}</ul>

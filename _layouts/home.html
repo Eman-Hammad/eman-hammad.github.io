@@ -6,7 +6,7 @@ layout: default
   <div class="duo">
     <div class="id stackp">
       <div class="who">{% include photo.html %}<div class="stackp"><h1>{{ me.name }}</h1>
-      <ul class="roles">{% for r in me.roles %}<li><strong>{{ r.title }}</strong>, {{ r.place | escape }}</li>{% endfor %}</ul></div></div>
+      <ul class="roles">{% for r in me.roles %}<li><strong>{{ r.title }}</strong>, {% if r.url %}<a href="{{ r.url | relative_url }}">{{ r.place | escape }}</a>{% else %}{{ r.place | escape }}{% endif %}</li>{% endfor %}</ul></div></div>
       <p class="lead">{{ me.short_bio }}</p>
       {% include profile_links.html %}
     </div>
@@ -20,10 +20,9 @@ layout: default
     <p class="lead">{{ lab.full_name }}</p>
     <p>{{ lab.mission }}</p>
     <div class="btns">
-      <a class="btn" href="{{ '/istar/' | relative_url }}">Visit iSTAR</a>
-      <a class="btn s" href="{{ '/istar/projects/' | relative_url }}">Projects</a>
-      <a class="btn s" href="{{ '/istar/team/' | relative_url }}">Team</a>
-      <a class="btn s" href="{{ '/istar/join/' | relative_url }}">Join us</a>
+      <a class="btn" href="{{ '/istar/' | relative_url }}">Meet the team</a>
+      <a class="btn s" href="{{ '/research/' | relative_url }}">Projects</a>
+      <a class="btn s" href="{{ '/contact/#join' | relative_url }}">Join us</a>
       {% include lab_github.html %}
     </div>
   </div>
@@ -34,7 +33,8 @@ layout: default
   <h2>Career path</h2>
   {% include career.html %}
   <h2 class="next">Highlights</h2>
-  <ul class="high">{% for h in site.data.highlights %}<li><h3>{{ h.title }}</h3><p>{{ h.text | escape }}</p>{% if h.link and h.link != "" %}<p><a href="{{ h.link | relative_url }}">{{ h.link_label | default: "Read more" }}</a></p>{% endif %}</li>{% endfor %}</ul>
+  {% include highlights.html limit=4 %}
+  <p class="more"><a class="btn s" href="{{ '/resources/' | relative_url }}">More highlights and resources</a></p>
 </section>
 
 <div class="mist"><section class="w sec">

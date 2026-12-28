@@ -19,7 +19,8 @@ If a change breaks something, open the file, click **History**, open the last go
 | News | `_data/news.yml` |
 | Publications | `_data/publications.yml` |
 | Career path | `_data/career.yml` |
-| Highlights | `_data/highlights.yml` |
+| Highlights (the first four show on the home page) | `_data/highlights.yml` |
+| Resources | `_data/resources.yml` |
 | Teaching | `_data/teaching.yml` |
 | Awards | `_data/awards.yml` |
 | Professional service | `_data/service.yml` |
@@ -27,7 +28,8 @@ If a change breaks something, open the file, click **History**, open the last go
 | Top menu | `_data/navigation.yml` |
 | Lab name, mission, logo, GitHub link, Join us text | `_data/istar/lab.yml` |
 | Research areas | `_data/istar/areas.yml` |
-| Projects | `_data/istar/projects.yml` |
+| Projects, current and completed | `_data/istar/projects.yml` |
+| Sponsor badges and logos | `_data/istar/sponsors.yml` |
 | Team | `_data/istar/people.yml` |
 | Team groups and their order | `_data/istar/groups.yml` |
 | Site title, search description, search listing | `_config.yml` |
@@ -56,6 +58,17 @@ Publication, at the top of `_data/publications.yml`:
   status: ""
   award: ""
   link: "https://doi.org/..."
+```
+
+Project, in `_data/istar/projects.yml`:
+
+```yaml
+- title: "Project title"
+  sponsors: [NSF]
+  years: 2027 to 2029
+  role: Principal investigator
+  link: ""
+  status: current
 ```
 
 Team member, in `_data/istar/people.yml`:
@@ -93,7 +106,7 @@ In `_config.yml`, change `under_construction: true` to `false`. Until then the s
 - **Colors and fonts:** the first lines of `assets/css/site.css`.
 - **A new university:** `_data/profile.yml`, `_data/career.yml`, and the tagline and description in `_config.yml`.
 - **Your own domain:** Settings > Pages > Custom domain, then change `url` in `_config.yml`.
-- **Moving iSTAR to its own site:** copy this whole repository. In the copy, delete the `pages` folder and `index.md`, move the pages in `istar` up to the top level, change their `permalink` lines, and shorten `_data/navigation.yml`. The lab's text is already separate, in `_data/istar`. In this repository, point the iSTAR menu item to the new address.
+- **Moving iSTAR to its own site:** copy this whole repository. In the copy, delete `index.md` and every file in `pages` except `research.html` and `contact.html`. In `istar/index.html`, change the `permalink` line to `/`. Then shorten `_data/navigation.yml`. The lab's text is already separate, in `_data/istar`. In this repository, point the iSTAR Team menu item to the new address.
 
 ## How it is organized
 
@@ -101,8 +114,8 @@ In `_config.yml`, change `under_construction: true` to `false`. Until then the s
 _config.yml      site settings
 _data/           all the text; _data/istar is the lab
 index.md         home page
-pages/           About, Research, Publications, Teaching, News, Contact
-istar/           lab pages, logo and lab styles
+pages/           About, Research and projects, Publications, Teaching, News, Resources and highlights, Contact and join us
+istar/           team page, lab logo and lab styles
 _layouts/        page frames
 _includes/       reusable parts; _includes/graphics has the drawings
 assets/          styles, script and images

@@ -3,3 +3,4 @@
 .mission{font:clamp(26px,3vw,38px)/1.2 var(--head);letter-spacing:-.02em;color:var(--navy)}
 .split{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}.split .wire{display:none}.split .run[stroke="#fff"]{stroke:#e0a526}
 @media(max-width:700px){.gold .lab{padding-block:36px 8px}.split{grid-template-columns:1fr}}
+.full{font:400 25px/1.15 var(--head);color:var(--royal)}

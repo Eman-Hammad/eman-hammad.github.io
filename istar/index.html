@@ -1,10 +1,11 @@
 ---
-title: "innovations in Systems Trust and Resilience"
+title: "iSTAR Team"
 permalink: /istar/
-description: "The iSTAR Lab, led by Eman Hammad: innovations in Systems Trust and Resilience."
+description: "The people of the iSTAR Lab, led by Eman Hammad: innovations in Systems Trust and Resilience."
 ---
 {% assign lab = site.data.istar.lab %}
-<div class="split"><p class="mission">{{ lab.mission }}</p>{% include graphics/lab.svg %}</div>
-<h2>Research areas</h2>
-{% include areas.html %}
-<div class="btns"><a class="btn" href="{{ "/istar/projects/" | relative_url }}">Projects</a><a class="btn s" href="{{ "/istar/team/" | relative_url }}">Team</a><a class="btn s" href="{{ "/istar/join/" | relative_url }}">Join us</a>{% include lab_github.html %}</div>
+<div class="split"><div class="stackp"><p class="full">{{ lab.full_name }}</p><p class="mission">{{ lab.mission }}</p>
+<div class="btns"><a class="btn" href="{{ "/research/" | relative_url }}">Research and projects</a><a class="btn s" href="{{ "/contact/#join" | relative_url }}">Join us</a>{% include lab_github.html %}</div></div>{% include graphics/lab.svg %}</div>
+{% for g in site.data.istar.groups %}{% assign list = site.data.istar.people | where: "group", g %}{% if list.size > 0 %}<h2>{{ g }}</h2>
+<ul class="people">{% for p in list %}<li>{% if p.photo != "" %}<img src="{{ p.photo | relative_url }}" alt="" width="120" height="120" loading="lazy">{% else %}{% assign w = p.name | split: " " %}<span class="initials" aria-hidden="true">{{ w.first | slice: 0 }}{{ w.last | slice: 0 }}</span>{% endif %}<div><h3>{% if p.link != "" %}<a href="{{ p.link | relative_url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3><p>{{ p.topic | escape }}</p>{% if p.now %}<p>Now at {{ p.now | escape }}</p>{% endif %}</div></li>{% endfor %}</ul>
+{% endif %}{% endfor %}

@@ -1,1 +1,5 @@
-{% assign list = site.data.istar.projects | where: "status", include.status %}<ul class="rows">{% for p in list %}<li><h3>{% if p.link and p.link != "" %}<a href="{{ p.link | relative_url }}">{{ p.title | escape }}</a>{% else %}{{ p.title | escape }}{% endif %}</h3><p>{{ p.sponsor | escape }}, {{ p.years }}<br>{{ p.role }}</p>{% if p.text and p.text != "" %}<p>{{ p.text | escape }}</p>{% endif %}</li>{% endfor %}</ul>
+{% assign list = site.data.istar.projects | where: "status", include.status %}<ul class="rows projects">{% for p in list %}<li>
+  <ul class="sponsors" aria-label="Sponsors">{% for code in p.sponsors %}{% assign s = site.data.istar.sponsors[code] %}<li>{% if s.logo != "" %}<img src="{{ s.logo | relative_url }}" alt="{{ s.name | escape }}" loading="lazy">{% else %}<abbr title="{{ s.name | escape }}">{{ s.badge }}</abbr>{% endif %}</li>{% endfor %}</ul>
+  <div><h3>{% if p.link and p.link != "" %}<a href="{{ p.link | relative_url }}">{{ p.title | escape }}</a>{% else %}{{ p.title | escape }}{% endif %}</h3>
+  <p>{% for code in p.sponsors %}{{ site.data.istar.sponsors[code].name | escape }}{% unless forloop.last %} and {% endunless %}{% endfor %}, {{ p.years }}<br>{{ p.role }}{% if p.note %}<br>{{ p.note | escape }}{% endif %}</p></div>
+</li>{% endfor %}</ul>

@@ -1,5 +1,5 @@
 # EXPLORE cards at the bottom of the home page. Keep four.
-- {title: Research, text: "Areas, questions and projects", url: /research/}
+- {title: Research and projects, text: "Research areas, current and completed projects", url: /research/}
 - {title: Publications, text: "Journal articles, conference papers and book chapters", url: /publications/}
 - {title: Teaching, text: Courses and mentoring, url: /teaching/}
 - {title: News, text: "Awards, papers, projects and talks", url: /news/}

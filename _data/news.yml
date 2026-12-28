@@ -3,6 +3,10 @@
 #   date   year-month, such as "2027-01"
 #   link   award page, paper or PDF; leave "" if there is none
 - date: "2026-12"
+  text: Congratulations to Osama Desouky and Ahmad Alkhateeb on passing their Ph.D. preliminary examinations!
+  link: /istar/
+  link_label: Meet the team
+- date: "2026-12"
   text: NSF awarded our EAGER project, Psychological Well-Being of Engineering Students in the ChatGPT Era.
   link: https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2642145
   link_label: NSF award page

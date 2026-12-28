@@ -5,14 +5,14 @@ import yaml
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 errors, todos = [], []
 GRAPHICS = {"layers", "network", "recovery", "rings"}
-groups = []
+groups, sponsors = [], {}
 
 RULES = {  # file: fields every entry must have
     "news": ["date", "text"], "career": ["years", "title", "place"], "highlights": ["title", "text"],
     "publications": ["title", "authors", "venue", "year", "type"], "teaching": ["code", "title"],
     "awards": ["year", "title"], "service": ["role", "place"], "explore": ["title", "url"],
-    "navigation": ["label"], "istar/areas": ["title", "text", "graphic"],
-    "istar/projects": ["title", "sponsor", "years", "status"], "istar/people": ["name", "group"],
+    "resources": ["group", "items"], "navigation": ["label"], "istar/areas": ["title", "text", "graphic"],
+    "istar/projects": ["title", "sponsors", "years", "status"], "istar/people": ["name", "group"],
 }
 
 def load(name):
@@ -33,6 +33,7 @@ def walk(name, value, label=""):
             if k in ("link", "url", "photo", "logo", "github") and v:
                 v = str(v)
                 if v.startswith("/"):
+                    v = v.split("#")[0]
                     if re.search(r"\.\w{2,4}$", v) and not (ROOT / v.lstrip("/")).exists():
                         errors.append(f"{name}.yml: {k} points to {v}, but that file was not uploaded")
                 elif not re.match(r"(https?://|mailto:)\S+$", v):
@@ -44,13 +45,15 @@ def walk(name, value, label=""):
     elif isinstance(value, str) and "TODO" in value:
         todos.append(f"{name}.yml: {value}")
 
-for name in ["profile", "istar/lab", "istar/groups", *RULES]:
+for name in ["profile", "istar/lab", "istar/groups", "istar/sponsors", *RULES]:
     data = load(name)
     if data is None:
         continue
     walk(name, data)
     if name == "istar/groups":
         groups = data
+    if name == "istar/sponsors":
+        sponsors = data
     if name not in RULES:
         continue
     if not isinstance(data, list):
@@ -82,6 +85,10 @@ for name in ["profile", "istar/lab", "istar/groups", *RULES]:
                     errors.append(f"{who}: \"{field}\" is missing; write {field}: \"\" if it is empty")
         if name == "istar/projects" and item.get("status") not in ("current", "completed"):
             errors.append(f"{who}: status should be current or completed")
+        if name == "istar/projects":
+            for code in item.get("sponsors") if isinstance(item.get("sponsors"), list) else ["(write sponsors like [NSF])"]:
+                if code not in sponsors:
+                    errors.append(f"{who}: sponsor {code} is not in sponsors.yml")
         if name == "istar/areas" and item.get("graphic") not in GRAPHICS:
             errors.append(f"{who}: graphic should be one of: {', '.join(sorted(GRAPHICS))}")
 

@@ -1,0 +1,10 @@
+---
+title: "Resources and highlights"
+permalink: /resources/
+description: "Highlights and useful links from Eman Hammad and the iSTAR Lab."
+---
+<h2>Highlights</h2>
+{% include highlights.html limit=100 %}
+{% for g in site.data.resources %}<h2>{{ g.group }}</h2>
+<ul class="rows">{% for r in g.items %}<li><h3><a href="{{ r.url | relative_url }}">{{ r.title | escape }}</a></h3><p>{{ r.text | escape }}</p></li>{% endfor %}</ul>
+{% endfor %}

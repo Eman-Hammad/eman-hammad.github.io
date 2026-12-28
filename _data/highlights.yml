@@ -1,4 +1,5 @@
-# HIGHLIGHTS on the home page. Keep four. "link" can stay empty.
+# HIGHLIGHTS on the home page. The first four show on the home page; all of them show on
+# the Resources and highlights page. "link" can stay empty.
 - title: Research funding
   text: Principal investigator, 911 Resilience and Conformance Testing, U.S. Department of Homeland Security
   link: ""
@@ -7,10 +8,25 @@
   link: https://arxiv.org/abs/2609.05739
   link_label: Read the paper
 - title: Leadership
-  text: Director of SPARTA, a thematic lab on trusted AI for critical infrastructures
+  text: Director of the iSTAR Lab and of SPARTA, a TAMIDS thematic lab on trusted AI for critical infrastructures
   link: https://sparta.tamids.tamu.edu/
   link_label: Visit SPARTA
 - title: Service
   text: Co-chair of CRAI 2026, the first workshop on composable resilience for agentic AI
   link: https://dsn2026.github.io/workshop_crai.html
   link_label: Workshop page
+- title: New NSF projects
+  text: Co-principal investigator on SCOPE-X, with Merit Network, and on an EAGER project on student well-being in the ChatGPT era
+  link: /research/#current
+  link_label: See the projects
+- title: Multi-agent learning
+  text: Paper on the value of bandwidth in multi-agent communication, accepted at AAMAS 2027
+  link: /publications/
+  link_label: See publications
+- title: Standards
+  text: Co-chair of IEEE P1950.1, a communications architectural framework for smart cities
+  link: ""
+- title: Best Paper Award
+  text: IEEE Ubiquitous Computing, Electronics and Mobile Communication Conference (UEMCON), 2025
+  link: /about/
+  link_label: See all awards

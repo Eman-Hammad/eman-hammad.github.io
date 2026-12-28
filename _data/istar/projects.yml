@@ -1,37 +1,108 @@
 # PROJECTS. Move a project to status: completed when it ends.
+#   sponsors   one or more short codes from sponsors.yml, such as [DHS, CISA]
+#   note       optional, such as a partner or program name
 # List only awarded projects here. This file is public on GitHub.
 - title: 911 Resilience and Conformance Testing
-  sponsor: U.S. Department of Homeland Security
+  sponsors: [DHS, CISA]
   years: 2025 to 2027
   role: Principal investigator
-  text: ""
   link: ""
   status: current
-- title: "EAGER: Psychological Well-Being of Engineering Students in the ChatGPT Era"
-  sponsor: National Science Foundation
-  years: 2027 to 2028
-  role: Co-principal investigator, with Noemi Mendoza Diaz (PI) and Kristy N. Cuthbert
-  text: ""
-  link: https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2642145
+- title: Piloting PNT Resilience for Critical Infrastructure
+  sponsors: [DHS]
+  years: 2026 to 2028
+  role: Co-principal investigator
+  note: Resilient positioning, navigation and timing, led by the Texas A&M Center for Applied Communications and Networks (CACN)
+  link: ""
   status: current
 - title: "SCOPE-X: Optimizing Merit's Network Telescope for High-Quality Large-Scale Datasets"
-  sponsor: National Science Foundation, with Merit Network
+  sponsors: [NSF]
   years: 2026 to 2029
   role: Co-principal investigator
-  text: ""
+  note: Led by Merit Network
   link: https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2612015
   status: current
+- title: "EAGER: Psychological Well-Being of Engineering Students in the ChatGPT Era"
+  sponsors: [NSF]
+  years: 2027 to 2028
+  role: Co-principal investigator, with Noemi Mendoza Diaz (PI) and Kristy N. Cuthbert
+  link: https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2642145
+  status: current
 - title: "SPARTA: Security, Privacy, and Resilience for Trusted AI in Critical Infrastructures"
-  sponsor: Texas A&M Institute of Data Science
+  sponsors: [TAMIDS, GCRI]
   years: 2026 to 2028
-  role: Principal investigator
-  text: ""
+  role: Principal investigator and lab director
   link: https://sparta.tamids.tamu.edu/
   status: current
-- title: "BranchMind: A Multi-Threaded AI Tutor with Cognitive Branching and Flow-Protected Conversations"
-  sponsor: Texas A&M Institute of Data Science
-  years: "2026"
-  role: Principal investigator
-  text: ""
+- title: Next Generation 911 Interoperability Testing, Phase 3
+  sponsors: [DHS]
+  years: 2024 to 2027
+  role: Co-principal investigator
   link: ""
   status: current
+- title: "BranchMind: A Multi-Threaded AI Tutor with Cognitive Branching and Flow-Protected Conversations"
+  sponsors: [TAMIDS]
+  years: 2026 to 2027
+  role: Principal investigator
+  link: ""
+  status: current
+
+- title: Harnessing Supply-Chain Flexibility and Renewable Variability in the Energy-Supply Chain Nexus
+  sponsors: [TAMU]
+  years: 2025 to 2026
+  role: Co-principal investigator, with Elnaz Kabir (PI)
+  note: Targeted Proposal Teams program
+  link: ""
+  status: completed
+- title: SBIR SecuLore
+  sponsors: [DHS]
+  years: "2025"
+  role: Co-principal investigator, with Walt Magnussen (PI)
+  note: Cybersecurity solutions for 911 emergency networks (ESInets) and call centers (PSAPs), with the Texas A&M Center for Applied Communications and Networks (CACN)
+  link: ""
+  status: completed
+- title: Phase 1 SBIR
+  sponsors: [DHS]
+  years: "2025"
+  role: Co-principal investigator, with Walt Magnussen (PI)
+  note: Cybersecurity solutions for 911 emergency networks (ESInets) and call centers (PSAPs), with the Texas A&M Center for Applied Communications and Networks (CACN)
+  link: ""
+  status: completed
+- title: "Cybersecurity Summer Research Institute 2023: NG911 and Maritime OT/ICS Risk Assessment"
+  sponsors: [DHS]
+  years: 2023 to 2024
+  role: Principal investigator
+  link: ""
+  status: completed
+- title: Voice Interoperability, Mission Critical Services
+  sponsors: [DHS]
+  years: 2023 to 2024
+  role: Co-principal investigator, with Walt Magnussen (PI)
+  link: ""
+  status: completed
+- title: TrustAI
+  sponsors: [TEES]
+  years: 2022 to 2023
+  role: Principal investigator
+  note: Second place, 2021 TEES Annual Research Conference pitch competition
+  link: ""
+  status: completed
+- title: Government Secure Voice Architecture
+  sponsors: [AFRL, DHS]
+  years: 2020 to 2023
+  role: Co-principal investigator, with Walt Magnussen (PI)
+  link: https://cacn.tamus.edu/government-secure-voice/
+  status: completed
+- title: A Deep-Defense Approach for Next-Gen Cyber-Resilient Interdependent Critical Infrastructure Systems
+  sponsors: [TEES]
+  years: 2021 to 2022
+  role: Principal investigator
+  note: First place, 2021 TEES Annual Research Conference pitch competition
+  link: ""
+  status: completed
+- title: Enhancing Cyber-Physical Resilience of ICS/SCADA Systems through Deception
+  sponsors: [ETAMU]
+  years: 2021 to 2022
+  role: Principal investigator
+  link: ""
+  status: completed

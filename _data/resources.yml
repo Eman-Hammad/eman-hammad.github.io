@@ -1,0 +1,16 @@
+# RESOURCES on the Resources and highlights page.
+# To add one: copy an "items" line under the right group, or copy a whole group.
+# Ideas: talk slides, datasets, code, teaching materials, guides for students.
+- group: Labs and workshops
+  items:
+    - {title: SPARTA Thematic Lab, text: "Security, privacy and resilience for trusted AI, at the Texas A&M Institute of Data Science", url: "https://sparta.tamids.tamu.edu/"}
+    - {title: CRAI 2026 workshop, text: "Composable Resilience for Agentic AI, held with DSN 2026", url: "https://dsn2026.github.io/workshop_crai.html"}
+    - {title: Government Secure Voice Architecture, text: "Project page at the Texas A&M Center for Applied Communications and Networks", url: "https://cacn.tamus.edu/government-secure-voice/"}
+- group: Papers to read online
+  items:
+    - {title: Human-AI Interactions and the Psychological Triad, text: "Survey, accepted in Computers in Human Behavior (PDF)", url: "https://arxiv.org/pdf/2510.17753"}
+    - {title: Resilient Control Loops in Autonomous Vehicles, text: "Second-place Best Paper, IEEE WF-PST 2026 (PDF)", url: "https://arxiv.org/pdf/2609.05739"}
+- group: For students
+  items:
+    - {title: Join the iSTAR Lab, text: "Who we are looking for and what to send", url: /contact/#join}
+    - {title: Courses, text: "What Dr. Hammad teaches at Texas A&M", url: /teaching/}
